@@ -45,7 +45,7 @@ dev = [
     "bump2version==1.0.1",
     "coverage==7.18.0",
     "pytest==9.2.0",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "Sphinx==9.0.4",
     "tox==4.68.3",
     # -bare: plugin only, relies on the system `uv` this project already
